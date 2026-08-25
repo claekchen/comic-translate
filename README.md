@@ -123,6 +123,8 @@ uv run comic.py
 ```
 This will launch the GUI
 
+For ZIP/CBZ batch translation from a terminal, see the [headless CLI guide](docs/CLI_zh-CN.md).
+
 ### Tips
 * If you have a CBR file, you'll need to install Winrar or 7-Zip then add the folder it's installed to (e.g "C:\Program Files\WinRAR" for Windows) to Path. If it's installed but not to Path, you may get the error, 
 ```bash

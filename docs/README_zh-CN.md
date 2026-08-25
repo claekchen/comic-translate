@@ -116,6 +116,8 @@ uv run comic.py
 ```
 這將啟動 GUI
 
+如需在终端中直接翻译 ZIP/CBZ 并返回新压缩包，请参阅[漫画翻译 CLI](CLI_zh-CN.md)。
+
 ### 提示
 * 如果您有 CBR 文件，您需要安装 Winrar 或 7-Zip，然后将其安装文件夹（例如 Windows 的 "C:\Program Files\WinRAR"）添加到 Path。如果已安装但未添加到 Path，您可能会收到错误：
 ```bash

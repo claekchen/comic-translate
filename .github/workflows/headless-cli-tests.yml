@@ -1,0 +1,23 @@
+name: Headless CLI tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install lint dependency
+        run: python -m pip install ruff
+      - name: Lint CLI modules
+        run: ruff check comic_cli.py headless tests modules/translation/llm/deepseek.py
+      - name: Run headless archive tests
+        run: python -m unittest discover -s tests -v
+      - name: Compile CLI modules
+        run: python -m py_compile comic_cli.py headless/*.py
